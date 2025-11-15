@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Hind+Madurai:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    font-family: "Hind Madurai";
+}
+
+.container {
+    max-width: 1155px;
+    padding: 0 15px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header {
+    background-color: #f2ceda49;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav_logo {
+    padding-right: 252px;
+}
+
+.nav_box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.nav_box a {
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    color: #150101;
+    list-style: none;
+    text-decoration: none;
+}
+
+.nav_box a:hover {
+    color: #D23166;
+    transition: 0.5s;
+
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    padding-left: 112px;
+}
+
+.btn button {
+    width: 165px;
+    height: 49px;
+    background-color: #D23166;
+    border-radius: 5px;
+    border-color: unset;
+}
+
+.ul {
+    width: fit-content;
+    height: fit-content;
+    background-color: transparent;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.li {
+    margin-bottom: 0px;
+
+}
+
+.button {
+    background-color: transparent;
+    font-family: sans-serif;
+    color: #D23166;
+    border: none;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 9px 10px;
+    cursor: pointer;
+    position: relative;
+    padding-left: 11px;
+    text-align: center;
+    transition: 0.1s;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.p {
+    z-index: 2;
+    position: relative;
+}
+
+.button:hover {
+    color: rgb(172, 40, 0);
+    text-align: center;
+}
+
+.button:hover::before {
+    transform: rotate(0deg);
+    width: 100%;
+    height: 40px;
+    top: 2px;
+    border-radius: 3px;
+    background-color: rgb(255, 83, 53);
+}
+
+.button::before {
+    content: "";
+    border-radius: 1px;
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: #D23166;
+    left: -10px;
+    top: 19px;
+    cursor: pointer;
+    transform: rotate(225deg);
+    transition: 0.3s;
+    z-index: -1;
+}
+
+.button:active::before {
+    background-color: rgb(255, 38, 0);
+}
+
+.nav_mobile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+
+}
+
+.intro_list {
+    display: flex;
+    align-items: center;
+    margin-top: 126px;
+    justify-content: center;
+}
+
+.intro_text {
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    color: #0F0101;
+}
+
+.intro_title {
+    font-family: "Fredoka One";
+    line-height: 121%;
+    padding-top: 6px;
+    font-size: 57px;
+    max-width: 665px;
+}
+
+.intro_title span {
+    color: #D23166;
+}
+
+
+.intro_text-link {
+    font-family: "Hind Madurai";
+    padding-top: 35px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: #0F0101;
+    max-width: 523px;
+}
+
+.into_logo img {
+    height: 600px;
+    max-width: 600px;
+
+}
+
+.btnn button {
+    width: 165px;
+    height: 49px;
+    background-color: #D23166;
+    border-radius: 5px;
+    border-color: unset;
+    font-family: "Hind Madurai";
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FFFFFF;
+    margin-top: 50px;
+}
+
+.section_wrap {
+    display: flex;
+    margin: 100px 0;
+    gap: 39px;
+
+}
+
+.section_img {
+    display: flex;
+    text-align: center;
+}
+
+.section_list p {
+    text-align: center;
+}
+
+.section_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section_list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 33px 26px;
+    border: 1px solid #00000008
+}
+
+.section_list:hover {
+    box-shadow: 20px 20px 50px 0px #00000008;
+    background-color: #FFFFFF;
+    transition: 0.5s;
+}
+
+.section_text {
+    padding-top: 24px;
+    font-family: "Hind Madurai";
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+
+}
+
+.section_textt {
+    padding-top: 25px;
+    font-family: "Hind Madurai";
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.section_texttt {
+    padding-top: 16px;
+
+    font-family: "Hind Madurai";
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.section_list-text {
+    padding-top: 10px;
+    font-family: "Hind Madurai";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: center;
+
+}
+
+.section_about_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 74px;
+}
+
+.section_about_img img{
+    max-width: 665px;
+    height: 665px;
+    width: 100%;
+}
+
+.section_about h2 {
+    max-width: 349px;
+    font-family: "Hind Madurai";
+    font-weight: 600;
+    font-size: 44.2px;
+    line-height: 120%;
+    letter-spacing: 0%;
+
+}
+
+.section_about_text {
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    max-width: 442px;
+    margin-top: 16px;
+    margin-bottom: 50px;
+}
+
+.section_about button {
+    background-color: #D64374;
+    width: 165px;
+    height: 49px;
+    border-radius: 5px;
+    border-color: unset;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #FAFAFA;
+
+}
+.section_2{
+    width: 100%;
+    background-color: #F8EDF0;
+}
